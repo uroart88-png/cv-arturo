@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Esta línea hace que la web se vea bien en el móvil -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arturo | Currículum web</title>
+
+  <!-- Bootstrap (primero) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Mi CSS (después, para poder cambiar cosas de Bootstrap) -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+ 
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">Arturo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#trayectoria">Trayectoria</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <header id="inicio" class="portada">
+    <div class="portada-contenido">
+      <img src="img/foto-perfil.jpg" alt="Foto de Arturo" class="foto">
+      <div class="portada-texto">
+        <h1>Arturo</h1>
+        <p class="subtitulo">Estudiante de Desarrollo de Aplicaciones Web</p>
+        <p>Me gusta crear páginas web y aprender a programar. Estudio en el IES San Andrés, en León.</p>
+        <a href="#proyectos" class="btn btn-warning">Ver proyectos</a>
+        <a href="#contacto" class="btn btn-outline-light">Contactar</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+
+    <section id="sobre-mi" class="seccion">
+      <div class="container">
+        <h2>Sobre mí</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <p>Soy Arturo y vivo en León. Ahora estoy haciendo el Grado Superior de Desarrollo de Aplicaciones Web en turno de tarde. Antes trabajé a jornada completa y tuve un pequeño negocio propio de productos LED.</p>
+            <p>Compaginar el trabajo, el negocio y los estudios me enseñó a organizarme y a trabajar con constancia. Ahora quiero dedicarme a la programación web.</p>
+          </div>
+          <div class="col-md-6">
+            <!-- Estos datos usan CSS Grid -->
+            <div class="datos">
+              <div class="dato"><strong>Ciudad</strong><span>León, España</span></div>
+              <div class="dato"><strong>Estudios</strong><span>DAW (FP Superior)</span></div>
+              <div class="dato"><strong>Centro</strong><span>IES San Andrés</span></div>
+              <div class="dato"><strong>Idiomas</strong><span>Español e inglés</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="habilidades" class="seccion seccion-gris">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <div class="row">
+
+          <div class="col-md-6">
+            <h3>Técnicas</h3>
+
+            <p class="etiqueta">HTML</p>
+            <div class="progress"><div class="progress-bar" style="width: 60%">60%</div></div>
+
+            <p class="etiqueta">CSS</p>
+            <div class="progress"><div class="progress-bar" style="width: 40%">40%</div></div>
+
+            <p class="etiqueta">Bootstrap</p>
+            <div class="progress"><div class="progress-bar" style="width: 30%">30%</div></div>
+
+            <p class="etiqueta">Java</p>
+            <div class="progress"><div class="progress-bar" style="width: 60%">60%</div></div>
+
+            <p class="etiqueta">Bases de datos (SQL)</p>
+            <div class="progress"><div class="progress-bar" style="width: 40%">40%</div></div>
+
+            <p class="etiqueta">Git y GitHub</p>
+            <div class="progress"><div class="progress-bar" style="width: 60%">60%</div></div>
+          </div>
+
+          <div class="col-md-6">
+            <h3>Personales</h3>
+
+            <p class="etiqueta">Trabajo en equipo</p>
+            <div class="progress"><div class="progress-bar" style="width: 90%">90%</div></div>
+
+            <p class="etiqueta">Atención al cliente</p>
+            <div class="progress"><div class="progress-bar" style="width: 80%">80%</div></div>
+
+            <p class="etiqueta">Organización del tiempo</p>
+            <div class="progress"><div class="progress-bar" style="width: 80%">80%</div></div>
+
+            <p class="etiqueta">Inglés</p>
+            <div class="progress"><div class="progress-bar" style="width: 65%">65%</div></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="trayectoria" class="seccion">
+      <div class="container">
+        <h2>Trayectoria</h2>
+
+        <div class="linea-tiempo">
+
+           <div class="hito">
+            <div class="fecha">Futuro</div>
+            <div class="hito-caja">
+              <h3>Desarrollador web</h3>
+              <p>Mi objetivo es trabajar creando páginas y aplicaciones web.</p>
+            </div>
+          </div>
+
+          <div class="hito">
+            <div class="fecha">2026 - Actualidad</div>
+            <div class="hito-caja">
+              <h3>Grado Superior en DAW</h3>
+              <p>IES San Andrés (Villabalter). Aprendo HTML, CSS, Java, bases de datos, redes y sistemas.</p>
+            </div>
+          </div>
+
+          <div class="hito">
+            <div class="fecha">Antes de 2026</div>
+            <div class="hito-caja">
+              <h3>Negocio propio de productos LED</h3>
+              <p>Busqué productos, los vendí online y preparé el contenido para promocionarlos.</p>
+            </div>
+          </div>
+
+          <div class="hito">
+            <div class="fecha">Antes de 2026</div>
+            <div class="hito-caja">
+              <h3>Trabajo a jornada completa de Fontanero</h3>
+              <p>Oficial de 2º.</p>
+            </div>
+          </div>
+
+          
+
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="proyectos" class="seccion seccion-gris">
+      <div class="container">
+        <h2>Proyectos</h2>
+
+        <div class="proyectos">
+
+          <div class="card">
+            <img src="img/proyecto-latubera.png" class="card-img-top" alt="Captura de la web LaTubera">
+            <div class="card-body">
+              <h3 class="card-title">Web de LaTubera</h3>
+              <p class="card-text">Web de 5 páginas para una empresa inventada, hecha con HTML y CSS para Lenguajes de Marcas y publicada en Netlify.</p>
+              <span class="badge text-bg-dark">HTML</span>
+              <span class="badge text-bg-dark">CSS</span>
+              <span class="badge text-bg-dark">Netlify</span>
+              <br>
+              <a href="https://celadon-treacle-e90ec8.netlify.app" target="_blank" class="btn btn-sm btn-warning mt-2">Ver web</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="img/proyecto-bd-diagrama.png" class="card-img-top" alt="Diagrama entidad-relación de LaTubera">
+            <div class="card-body">
+              <h3 class="card-title">Base de datos de LaTubera</h3>
+              <p class="card-text">Diseño de una base de datos relacional con 9 tablas: diagrama entidad-relación, modelo relacional y normalización hasta 3FN.</p>
+              <span class="badge text-bg-dark">Modelo E-R</span>
+              <span class="badge text-bg-dark">Modelo relacional</span>
+              <span class="badge text-bg-dark">3FN</span>
+              <br>
+              <a href="docs/latubera-base-de-datos.pdf" target="_blank" class="btn btn-sm btn-warning mt-2">Ver PDF</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="img/proyecto-java-cuenta.png" class="card-img-top" alt="Código de la clase Cuenta en Java">
+            <div class="card-body">
+              <h3 class="card-title">Clase Cuenta en Java</h3>
+              <p class="card-text">Clase que simula una cuenta bancaria: guarda el titular y el saldo, e ingresa y retira dinero contando las operaciones. Hecha en BlueJ.</p>
+              <span class="badge text-bg-dark">Java</span>
+              <span class="badge text-bg-dark">BlueJ</span>
+              <br>
+              <a href="docs/Cuenta.java" target="_blank" class="btn btn-sm btn-warning mt-2">Ver código</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contacto" class="seccion">
+      <div class="container">
+        <h2>Contacto</h2>
+
+        <div class="contacto">
+          <div class="contacto-datos">
+            <p><strong>Correo:</strong> Uroart88@gmail.com</p>
+            <p><strong>Teléfono:</strong> 614 28 75 38</p>
+            <p><strong>Ciudad:</strong> León</p>
+          </div>
+
+          <form class="contacto-form" action="#" method="post">
+            <div class="mb-3">
+              <label for="nombre" class="form-label">Nombre</label>
+              <input type="text" class="form-control" id="nombre">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Correo</label>
+              <input type="email" class="form-control" id="email">
+            </div>
+            <div class="mb-3">
+              <label for="mensaje" class="form-label">Mensaje</label>
+              <textarea class="form-control" id="mensaje" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>© 2026 Arturo - CV web hecho con HTML, CSS y Bootstrap</p>
+  </footer>
+
+ 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

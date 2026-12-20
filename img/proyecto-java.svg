@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <rect width="600" height="360" fill="#17223b"/>
+  <g font-family="Courier New, monospace" font-size="24">
+    <text x="50" y="80" fill="#ffb703">public class</text><text x="230" y="80" fill="#fff">Coche {</text>
+    <text x="90" y="125" fill="#7fb2ff">private String</text><text x="285" y="125" fill="#fff">marca;</text>
+    <text x="90" y="170" fill="#7fb2ff">private int</text><text x="250" y="170" fill="#fff">km;</text>
+    <text x="90" y="230" fill="#ffb703">public void</text><text x="260" y="230" fill="#fff">arrancar() {</text>
+    <text x="130" y="275" fill="#8fd694">// ...</text>
+    <text x="90" y="310" fill="#fff">}</text>
+    <text x="50" y="345" fill="#fff">}</text>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#2b3a67"/>
+  <circle cx="200" cy="155" r="70" fill="#ffb703"/>
+  <path d="M60 400 C60 290 130 245 200 245 C270 245 340 290 340 400 Z" fill="#ffb703"/>
+  <text x="200" y="385" font-family="Arial" font-size="22" text-anchor="middle" fill="#17223b">Cambia esta foto por la tuya</text>
+</svg>
